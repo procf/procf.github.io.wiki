@@ -1,6 +1,6 @@
 ## Blog Posts
 
-Use Codespaces or [forks](https://github.com/procf/procf.github.io/wiki/(02)-Adding-Your-Profile-Page#making-changes-via-fork) to make these changes. 
+Use Codespaces or [forks](https://github.com/procf/procf.github.io/wiki/2-Adding-Your-Profile-Page#making-changes-via-fork) to make these changes. 
 
 Head to `/_posts` folder to add a new blog post. Name your post files in the format `YYYY-MM-DD-your-post-title.md`, and pages will be generated at urls in the format `yoursite.com/YYYY/MM/DD/your-post-title`. Use the template below or an example blog post from those already published in the [`/posts` folder](https://github.com/procf/procf.github.io/tree/main/_posts). 
 
