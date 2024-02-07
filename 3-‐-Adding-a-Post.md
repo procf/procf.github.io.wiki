@@ -1,4 +1,4 @@
-## Blog Posts
+## Posts (news, events, blog, etc.)
 
 Use Codespaces or [forks](https://github.com/procf/procf.github.io/wiki/2-Adding-Your-Profile-Page#making-changes-via-fork) to make these changes. 
 
