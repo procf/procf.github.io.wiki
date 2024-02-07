@@ -63,6 +63,6 @@ This field is a list of aliases or variations of the team member's name to searc
 Social media links/handles for the team member, _without_ any prefixes like `@`, `www.`, etc.
 
 
-** Making changes via "fork" **
+## Making changes via "fork"
 
 If you do not have full access to this repo as a memeber of the PRO-CF Github Organization, then the first time you want to contribute to the website you will need to "fork" the repository (you won't need to do this again). This fork is a personal copy of the website into your own Github account. You can then make edits or add files in your forked version of the repository. Once you have finished your changes, head to the [pull request tab](https://github.com/procf/procf.github.io/pulls) and click the `new pull request` button. Be sure to make a pull request on the main website repository as opposed to your forked version. You will then be able to request your changes be included in the main website's repo. This pull request notifies us of the request. Don't forget to also update your own repository once the pull request is fulfilled. To do this, click on the `Fetch Upstream` button found in your forked version and it will update your branch with the newest up to date version. This will make future pull requests easier to navigate.
